@@ -1,0 +1,48 @@
+{% include 'layout.html' %}
+
+<div class="container">
+    <div class="card">
+        <div class="card-header">Make a new todo</div>
+        <div class="card-body">
+            <form id="todoForm">
+                <div class="form-group">
+                    <label>Title</label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="title"
+                        name="title"
+                        required
+                    />
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea
+                        class="form-control"
+                        id="description"
+                        name="description"
+                        rows="3"
+                        required
+                    ></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Priority</label>
+                    <select
+                        class="form-control"
+                        id="priority"
+                        name="priority"
+                        required
+                    >
+                        <option value="1">1 - Lowest</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5 - Highest</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Add Todo</button>
+                <a href="/todos/todo-page" class="btn btn-outline-info">Back</a>
+            </form>
+        </div>
+    </div>
+</div>

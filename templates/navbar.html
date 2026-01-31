@@ -1,0 +1,51 @@
+<div>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+        <a href="#" class="navbar-brand">Tod-do App</a>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-toggle="collapse"
+            data-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle Navigation"
+        >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                {% if user %}
+                <li class="nav-item active">
+                    <a href="/todos/todo-page" class="nav-link">Home</a>
+                </li>
+                {% endif %}
+            </ul>
+
+            <ul class="navbar-nav ml-auto">
+                {% if user %}
+                <li class="nav-item m-1">
+                    <a
+                        type="button"
+                        class="btn btn-outline-light text-white"
+                        onclick="logout()"
+                        >Logout</a
+                    >
+                </li>
+                {% else %}
+                <li class="nav-item m-1">
+                    <a href="/auth/login-page" class="btn btn-outline-light"
+                        >Login</a
+                    >
+                </li>
+                <li class="nav-item m-1">
+                    <a
+                        href="/auth/register-page"
+                        class="btn btn-outline-light"
+                        >Register</a
+                    >
+                </li>
+                {% endif %}
+            </ul>
+        </div>
+    </nav>
+</div>
